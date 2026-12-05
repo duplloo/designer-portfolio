@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо дизайнера | Адаптивна версія</title>
+
+    <!-- Підключення кириличних шрифтів Cormorant Garamond та Plus Jakarta Sans (ЛР №11) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Підключення зовнішнього файлу стилів -->
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+</head>
+<body>
+
+    <!-- Навігаційна шапка сайту -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">Design.Studio</a>
+            <nav aria-label="Головне меню">
+                <ul>
+                    <li><a href="#hero">Головна</a></li>
+                    <li><a href="#works">Проєкти</a></li>
+                    <li><a href="#about">Про мене</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Секція знайомства (Hero) -->
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Створюю візуальну <span class="accent">естетику</span> та зручні інтерфейси</h1>
+                <p>Графічний та UI/UX дизайнер. Проєктую айдентику, багатосторінкові видання, вебінтерфейси та дизайн-системи з увагою до типографіки й доступності.</p>
+                <a href="#works" class="btn-action btn">Переглянути роботи</a>
+            </div>
+            <figure>
+                <img src="images/avatar.jpg" alt="Фото дизайнера">
+            </figure>
+        </section>
+
+        <!-- Секція портфоліо: адаптивна Flexbox-галерея (ЛР №12) -->
+        <section id="works" class="showcase-section">
+            <h2>Вибрані проєкти</h2>
+            <div class="gallery-flex">
+
+                <!-- Картка кейсу №1 -->
+                <article class="work-item">
+                    <figure class="work-thumb">
+                        <img src="images/branding-nordic.jpg" alt="Айдентика пекарні Nordic Grain">
+                        <span class="work-badge">Брендинг</span>
+                    </figure>
+                    <div class="work-body">
+                        <h3>Айдентика крафтової пекарні «Nordic Grain»</h3>
+                        <p>Створення логотипа, фірмової типографіки та еко-пакування.</p>
+                        <div class="work-stack">
+                            <span>Illustrator</span>
+                            <span>InDesign</span>
+                            <span>CMYK</span>
+                        </div>
+                        <a href="#contact" class="btn-explore">Оглянути проєкт <span class="arrow">→</span></a>
+                    </div>
+                </article>
+
+                <!-- Картка кейсу №2 -->
+                <article class="work-item">
+                    <figure class="work-thumb">
+                        <img src="images/editorial-book.jpg" alt="Артбук Сучасна архітектура">
+                        <span class="work-badge">Видавництво</span>
+                    </figure>
+                    <div class="work-body">
+                        <h3>Артбук «Архітектура українського модернізму»</h3>
+                        <p>Модульна сітка, підготовка до друку, робота з архівними фотографіями та папером.</p>
+                        <div class="work-stack">
+                            <span>InDesign</span>
+                            <span>Photoshop</span>
+                            <span>Prepress</span>
+                        </div>
+                        <a href="#contact" class="btn-explore">Оглянути проєкт <span class="arrow">→</span></a>
+                    </div>
+                </article>
+
+                <!-- Картка кейсу №3 -->
+                <article class="work-item">
+                    <figure class="work-thumb">
+                        <img src="images/ui-fintech.jpg" alt="Мобільний застосунок FinFlow">
+                        <span class="work-badge">UI/UX Design</span>
+                    </figure>
+                    <div class="work-body">
+                        <h3>Дизайн-система та застосунок «FinFlow»</h3>
+                        <p>Проєктування інтерфейсу керування фінансами з повною підтримкою доступності WCAG.</p>
+                        <div class="work-stack">
+                            <span>Figma</span>
+                            <span>Design Tokens</span>
+                            <span>Prototyping</span>
+                        </div>
+                        <a href="#contact" class="btn-explore">Оглянути проєкт <span class="arrow">→</span></a>
+                    </div>
+                </article>
+
+                <!-- Картка кейсу №4 -->
+                <article class="work-item">
+                    <figure class="work-thumb">
+                        <img src="images/web-gallery.jpg" alt="Вебсайт музею мистецтв">
+                        <span class="work-badge">Web Design</span>
+                    </figure>
+                    <div class="work-body">
+                        <h3>Цифрова платформа галереї сучасного мистецтва</h3>
+                        <p>Адаптивний вебсайт для онлайн-виставок та продажу квитків.</p>
+                        <div class="work-stack">
+                            <span>Figma</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+                        <a href="#contact" class="btn-explore">Оглянути проєкт <span class="arrow">→</span></a>
+                    </div>
+                </article>
+
+                <!-- Картка кейсу №5 -->
+                <article class="work-item">
+                    <figure class="work-thumb">
+                        <img src="images/packaging-tea.jpg" alt="Пакування колекції чаю">
+                        <span class="work-badge">Пакування</span>
+                    </figure>
+                    <div class="work-body">
+                        <h3>Лінійка органічного чаю «Карпатський збір»</h3>
+                        <p>Розробка висічки, авторські ботанічні ілюстрації та тиснення фольгою.</p>
+                        <div class="work-stack">
+                            <span>Illustrator</span>
+                            <span>3D Mockup</span>
+                            <span>Pantone</span>
+                        </div>
+                        <a href="#contact" class="btn-explore">Оглянути проєкт <span class="arrow">→</span></a>
+                    </div>
+                </article>
+
+                <!-- Картка кейсу №6 -->
+                <article class="work-item">
+                    <figure class="work-thumb">
+                        <img src="images/motion-poster.jpg" alt="Афіша фестивалю дизайну">
+                        <span class="work-badge">Типографіка</span>
+                    </figure>
+                    <div class="work-body">
+                        <h3>Серія плакатів для фестивалю «Книжковий простір»</h3>
+                        <p>Експериментальна акцидентна типографіка та анімовані діджитал-носії.</p>
+                        <div class="work-stack">
+                            <span>Typography</span>
+                            <span>After Effects</span>
+                            <span>Print</span>
+                        </div>
+                        <a href="#contact" class="btn-explore">Оглянути проєкт <span class="arrow">→</span></a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Секція Про мене -->
+        <section id="about">
+            <h2>Про мене та підхід до роботи</h2>
+            <p>Спеціалізуюся на поєднанні класичних правил видавничої верстки з сучасними вебстандартами. Кожен макет будується на чіткій модульній сітці, вивіреній контрастності та продуманій взаємодії на будь-якому екрані — від широкоформатного монітора до смартфона.</p>
+        </section>
+
+        <!-- Форма зворотного зв'язку -->
+        <section id="contact">
+            <h2>Обговорити проєкт</h2>
+            <form action="#" method="post">
+                <label for="name">Ваше ім’я</label>
+                <input type="text" id="name" name="name" placeholder="Олена Коваленко" required>
+
+                <label for="email">Електронна пошта</label>
+                <input type="email" id="email" name="email" placeholder="olena@example.com" required>
+
+                <label for="message">Опис завдання</label>
+                <textarea id="message" name="message" rows="5" placeholder="Розкажіть коротко про ваш проєкт, терміни та побажання..." required></textarea>
+
+                <button type="submit" class="btn-action">Надіслати повідомлення</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer>
+        <p>© 2026 Портфоліо дизайнера. Всі права захищено. Відповідає стандартам WCAG 2.1 AA.</p>
+    </footer>
+
+</body>
+</html>
